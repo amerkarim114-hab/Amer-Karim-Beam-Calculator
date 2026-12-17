@@ -1,3 +1,11 @@
+<!-- ak-author -->
+<p align="center">
+  <a href="https://eng-amer-karim.vercel.app"><img src="author.png" width="88" height="88" alt="Eng. Amer Karim"></a><br>
+  <a href="https://eng-amer-karim.vercel.app"><b>Eng. Amer Karim</b> — Senior 2027 · One Day or One Day</a>
+</p>
+
+---
+
 # Amer Karim Beam Calculator
 
 A simply supported beam under point loads and uniformly distributed loads, in C11: reactions from statics, then shear, bending moment and deflection along the span. Written for the mechanics side of the Thanawiya physics and for first-year structural work.
